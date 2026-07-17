@@ -1,0 +1,13 @@
+## .NET / Visual Studio / VS Code
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## Local settings (optional - uncomment if you don't want to share connection strings)
+# appsettings.Development.json
