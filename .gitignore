@@ -11,3 +11,15 @@ Thumbs.db
 
 ## Local settings (optional - uncomment if you don't want to share connection strings)
 # appsettings.Development.json
+
+## Database
+Data/*.db
+
+## Personal / sample images
+wwwroot/images/
+
+## Third-party libraries (restore via libman)
+wwwroot/lib/bootstrap/
+wwwroot/lib/jquery/
+wwwroot/lib/jquery-validation/
+wwwroot/lib/jquery-validation-unobtrusive/
